@@ -13,6 +13,7 @@
 
 ### 🧑‍💻 About Me
 
+- 🔭 Currently working as **PHP & Node.js Developer** at **AUTODOC**
 - ⚡ 4+ years of professional experience in full-stack development
 - 🌱 Always learning and building new things
 - 🛠️ I build real products — CRMs, bots, REST APIs, mobile apps
@@ -31,6 +32,7 @@
 **Frontend & Mobile**
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Databases & Infra**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
