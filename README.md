@@ -13,7 +13,6 @@
 
 ### 🧑‍💻 About Me
 
-- 🔭 Currently working as **PHP & Node.js Developer** at **AUTODOC**
 - ⚡ 4+ years of professional experience in full-stack development
 - 🌱 Always learning and building new things
 - 🛠️ I build real products — CRMs, bots, REST APIs, mobile apps
