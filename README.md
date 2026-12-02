@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/elmurod-mamajanov-6655a62b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:mamajanovelmurod@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -39,16 +39,6 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-### 📌 Notable Projects
-
-| Project | Stack | Description |
-|--------|-------|-------------|
-| [happytel.uz](https://happytel.uz) | Laravel, WebSocket, Payme/Click | CRM with eSIM generation & payment integrations |
-| [izohla.uz](https://izohla.uz) | NestJS, React | Local business listing & review platform |
-| [i4u.uz](https://i4u.uz) | Laravel | URL shortener service |
 
 ---
 
